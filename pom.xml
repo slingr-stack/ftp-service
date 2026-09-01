@@ -15,7 +15,7 @@
         <!-- Slingr versions -->
         <slingr.slingr-service.version>1.6.6</slingr.slingr-service.version>
         <!-- Dependency versions -->
-        <camel.version>2.18.3</camel.version>
+        <camel.version>4.14.9</camel.version>
         <jsch.version>0.1.54</jsch.version>
         <jakarta.version>4.0.2</jakarta.version>
         <glassfish.version>2.3.2</glassfish.version>
